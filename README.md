@@ -20,8 +20,7 @@ A Python project that analyzes student marks and academic performance using data
 A Data Science project focused on analyzing credit risk using a dataset and machine learning techniques.
 
 **Explore my projects:**  
-[GitHub Repositories](https://github.com/samvedhav27-ux)
-
+[GitHub Repositories](https://github.com/raopiyush2726)
 ## 🧠 Coding Practice
 
 I am improving my programming and problem-solving skills through:
@@ -44,7 +43,7 @@ I am improving my programming and problem-solving skills through:
 
 ## 🌐 Connect With Me
 
-- **GitHub:** [samvedhav27-ux](https://github.com/samvedhav27-ux)
+- **GitHub:** [raopiyush2726]((https://github.com/raopiyush2726)
 - **LinkedIn:**https://www.linkedin.com/in/piyush-yadav-540804430/
 ---
 
